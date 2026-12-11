@@ -1,0 +1,37 @@
+name: Bug report
+description: Something does not work as documented
+labels: [bug]
+body:
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: Minimal code or steps that show the problem.
+      render: php
+    validations:
+      required: true
+  - type: input
+    id: package-version
+    attributes:
+      label: Package version
+      placeholder: e.g. 1.0.1
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: PHP / Laravel version
+      placeholder: e.g. PHP 8.4, Laravel 13
+  - type: textarea
+    id: logs
+    attributes:
+      label: Error output or logs
+      description: Remove API keys, tokens and customer data before pasting.
+      render: text
